@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, .brand-font {
+  font-family: 'Playfair Display', serif;
+}
+
+.bg-mesh {
+  background-color: #0f172a;
+  background-image:
+    radial-gradient(at 0% 0%, hsla(217,100%,13%,1) 0, transparent 50%),
+    radial-gradient(at 50% 0%, hsla(224,71%,19%,1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(217,91%,21%,1) 0, transparent 50%);
+}
+
+.text-gold {
+  background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
